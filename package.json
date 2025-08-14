@@ -1,0 +1,50 @@
+{
+  "name": "nextjs-trading-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "setup-db": "tsx scripts/setup-dynamodb.ts",
+    "setup-postgres": "tsx scripts/setup-postgres.ts",
+    "test-postgres": "tsx scripts/test-postgres.ts",
+    "check-tables": "tsx scripts/check-tables.ts",
+    "check-trading-analysis": "tsx scripts/check-trading-analysis.ts"
+  },
+  "dependencies": {
+    "@dynamic-labs/bitcoin": "^4.25.10",
+    "@dynamic-labs/ethereum": "^4.25.10",
+    "@dynamic-labs/sdk-react-core": "^4.25.10",
+    "@types/pg": "^8.15.5",
+    "aws-sdk": "^2.1692.0",
+    "axios": "^1.11.0",
+    "bcryptjs": "^3.0.2",
+    "chart.js": "^4.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "lodash": "^4.17.21",
+    "next": "^15.4.6",
+    "pg": "^8.16.3",
+    "react": "^19.1.0",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "^19.1.0",
+    "styled-components": "^6.1.19",
+    "viem": "^2.33.3",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.6",
+    "tailwindcss": "^4",
+    "tsx": "^4.20.3",
+    "typescript": "^5"
+  }
+}
